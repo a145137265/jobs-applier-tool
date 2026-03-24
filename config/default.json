@@ -1,0 +1,65 @@
+{
+  "app": {
+    "name": "Jobs Applier Tool",
+    "version": "1.0.0",
+    "headless": true,
+    "maxConcurrency": 1,
+    "maxDailyApplications": 50,
+    "cooldownHours": 6
+  },
+  "browser": {
+    "userDataDir": "./data/browser-data",
+    "viewport": { "width": 1280, "height": 720 },
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+  },
+  "delay": {
+    "minMs": 3000,
+    "maxMs": 8000,
+    "typingSpeed": { "min": 50, "max": 150 },
+    "pageLoadTimeout": 30000
+  },
+  "filters": {
+    "jobTypes": ["full-time", "contract"],
+    "experienceLevels": ["entry", "mid", "senior"],
+    "remoteOnly": false,
+    "minSalary": 0,
+    "maxDaysOld": 30,
+    "excludedCompanies": [],
+    "excludedKeywords": []
+  },
+  "platforms": {
+    "linkedin": {
+      "enabled": true,
+      "email": "",
+      "password": "",
+      "searchKeywords": ["software engineer", "frontend developer", "backend developer"],
+      "locations": ["United States", "Remote"],
+      "radius": 50
+    },
+    "indeed": {
+      "enabled": true,
+      "searchKeywords": ["software engineer", "developer"],
+      "locations": ["US"],
+      "radius": 50
+    },
+    "glassdoor": {
+      "enabled": false,
+      "email": "",
+      "password": "",
+      "searchKeywords": ["software engineer"],
+      "locations": ["United States"]
+    }
+  },
+  "proxy": {
+    "enabled": false,
+    "list": []
+  },
+  "resume": {
+    "path": "./data/resume.pdf",
+    "textPath": "./data/resume.txt"
+  },
+  "output": {
+    "resultsDir": "./data/results",
+    "logDir": "./logs"
+  }
+}

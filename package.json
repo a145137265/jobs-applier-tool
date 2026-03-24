@@ -1,0 +1,23 @@
+{
+  "name": "jobs-applier-tool",
+  "version": "1.0.0",
+  "description": "自动化求职投递工具 - 基于 Playwright",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node src/index.js --dev",
+    "test": "node src/test.js",
+    "config": "node src/config-generator.js"
+  },
+  "keywords": ["job", "applier", "automation", "playwright", "resume"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "playwright": "^1.40.0",
+    "dotenv": "^16.3.1",
+    "pdf-parse": "^1.1.1",
+    "xlsx": "^0.18.5",
+    "uuid": "^9.0.0",
+    "winston": "^3.11.0"
+  }
+}

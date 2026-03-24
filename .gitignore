@@ -1,0 +1,32 @@
+# 依赖
+node_modules/
+package-lock.json
+
+# 浏览器数据
+data/browser-data/
+
+# 日志
+logs/*.log
+
+# 结果
+data/results/*.jsonl
+data/results/*.xlsx
+
+# 环境变量
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 临时文件
+tmp/
+temp/
+*.tmp
